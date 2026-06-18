@@ -1,0 +1,1 @@
+공통 skills/create-api.md 참고

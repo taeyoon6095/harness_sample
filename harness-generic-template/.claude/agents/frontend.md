@@ -1,0 +1,1 @@
+공통 agents/frontend.md 참고

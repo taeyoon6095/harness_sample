@@ -1,0 +1,1 @@
+공통 agents/qa.md 참고
